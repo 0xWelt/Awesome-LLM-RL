@@ -41,9 +41,26 @@ Design directories from entries that exist. Do not add empty directories. Every 
 
 ```
 contents/
-├── rl-frameworks/                  # flat; one file per framework
+├── rl-frameworks/                         # flat; one file per framework
 │   ├── _meta.md
 │   └── <framework>.md
+├── evaluation-rollout-frameworks/         # flat; one file per framework
+│   ├── _meta.md
+│   └── <framework>.md
+├── eval-training-harnesses/               # flat; one file per harness
+│   ├── _meta.md
+│   └── <harness>.md
+├── sandboxes/
+│   ├── _meta.md
+│   ├── hosted/
+│   │   ├── _meta.md
+│   │   └── <entry>.md
+│   ├── dual-mode/
+│   │   ├── _meta.md
+│   │   └── <entry>.md
+│   └── self-hosted/
+│       ├── _meta.md
+│       └── <entry>.md
 └── runtime-engines/
     ├── _meta.md
     ├── inference-engines/
