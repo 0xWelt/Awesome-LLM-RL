@@ -28,6 +28,8 @@ Una lista curada de proyectos de código abierto, herramientas y recursos de apr
   - [Motores de Inferencia](#inference-engines)
     - [vLLM](#vllm)
     - [SGLang](#sglang)
+  - [Infraestructura de inferencia](#inference-infrastructure)
+    - [MFlashKV](#mflashkv)
   - [Motores de Entrenamiento](#training-engines)
     - [Megatron-LM](#megatron-lm)
     - [DeepSpeed](#deepspeed)
@@ -92,6 +94,14 @@ vLLM es un motor de inferencia y servicio de alto rendimiento y eficiente en mem
 #### [SGLang](https://github.com/sgl-project/sglang)
 
 SGLang es un framework de servicio rápido para modelos de lenguaje grandes y modelos de lenguaje de visión que co-diseña el runtime del backend y el lenguaje del frontend para aplicaciones de LLM de alto rendimiento. Cuenta con RadixAttention para el almacenamiento en caché de prefijos, un planificador de CPU sin sobrecarga, desagregación de prefill-decode, decodificación especulativa y procesamiento por lotes continuo, mientras proporciona un frontend pythonico para llamadas de generación encadenadas, prompting avanzado, flujo de control y entradas multimodales. Soporta extensas familias de modelos (Llama, Qwen, DeepSeek, GPT, Gemma, etc.) y está desplegado a escala masiva en más de 1M de GPUs en todo el mundo; SGLang impulsa billones de tokens diariamente para empresas líderes incluyendo xAI, AMD, NVIDIA, Google Cloud y Microsoft Azure.
+
+### Infraestructura de inferencia
+
+> Infraestructura de caché KV y de E/S de almacenamiento usada por la inferencia de LLM, no un motor de servicio completo ni un framework de RL.
+
+#### [MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
+
+MFlashKV es la biblioteca de transferencia IoLink y el módulo de kernel de Linux, con licencia MIT, de MiniMax, que permite a los kernels del acelerador leer y escribir bloques de 4 KiB directamente en SSD NVMe para la caché KV. CUDA en GPUs Hopper y posteriores controla un par de colas RoCEv2 mediante DOCA GPUNetIO, y Ascend 950 AIV controla una cola UDMA local; un módulo de destino en el host del SSD posee el controlador NVMe y exporta sus colas. En un replay de MiniMax-M4, el [artículo](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf) reporta alrededor de 1.39× el rendimiento de salida de una caché totalmente en HBM bajo una restricción de TPOT mediano de 25 ms.
 
 ### Motores de Entrenamiento
 

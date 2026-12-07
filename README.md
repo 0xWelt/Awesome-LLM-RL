@@ -28,6 +28,8 @@ A Curated List of Open-Source Projects, Tools, and Learning Resources about Rein
   - [Inference Engines](#inference-engines)
     - [vLLM](#vllm)
     - [SGLang](#sglang)
+  - [Inference Infrastructure](#inference-infrastructure)
+    - [MFlashKV](#mflashkv)
   - [Training Engines](#training-engines)
     - [Megatron-LM](#megatron-lm)
     - [DeepSpeed](#deepspeed)
@@ -93,6 +95,14 @@ vLLM is a high-throughput and memory-efficient inference and serving engine for 
 #### [SGLang](https://github.com/sgl-project/sglang)
 
 SGLang is a fast serving framework for large language models and vision language models that co-designs backend runtime and frontend language for high-performance LLM applications. It features RadixAttention for prefix caching, zero-overhead CPU scheduler, prefill-decode disaggregation, speculative decoding, and continuous batching, while providing a Pythonic frontend for chained generation calls, advanced prompting, control flow, and multi-modal inputs. Supporting extensive model families (Llama, Qwen, DeepSeek, GPT, Gemma, etc.) and deployed at massive scale across 1M+ GPUs worldwide, SGLang powers trillions of tokens daily for leading enterprises including xAI, AMD, NVIDIA, Google Cloud, and Microsoft Azure.
+
+### Inference Infrastructure
+
+> KV-cache and storage I/O infrastructure used by LLM inference, not a full serving engine and not an RL framework.
+
+#### [MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
+
+MFlashKV is MiniMax's MIT-licensed IoLink transfer library and Linux kernel module that lets accelerator kernels read and write 4 KiB blocks directly on NVMe SSDs for KV cache. CUDA on Hopper and newer GPUs drives a RoCEv2 queue pair through DOCA GPUNetIO, and Ascend 950 AIV drives a local UDMA queue; a target module on the SSD host owns the NVMe controller and exports its queues. On one MiniMax-M4 replay, the [paper](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf) reports about 1.39× the output throughput of an all-HBM cache under a 25 ms median TPOT constraint.
 
 ### Training Engines
 
