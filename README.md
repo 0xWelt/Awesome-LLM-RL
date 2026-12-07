@@ -19,13 +19,19 @@ This repository is Awesome-LLM-RL. It is maintained in English.
 > files describing each folder. The live website is generated from these files
 > by `yaal/scripts/parse-readme.js`. This README is the positioning page, not the entry catalog.
 
-[RL Frameworks](contents/rl-frameworks/) are filed flat, one file per framework. [Runtime Engines](contents/runtime-engines/) has [Inference Engines](contents/runtime-engines/inference-engines/), [Inference Infrastructure](contents/runtime-engines/inference-infrastructure/), [Weight Update](contents/runtime-engines/weight-update/), [Training Engines](contents/runtime-engines/training-engines/), [Distributed Runtimes](contents/runtime-engines/distributed-runtimes/), [Rollout Data](contents/runtime-engines/rollout-data/), and [Shared Filesystems](contents/runtime-engines/shared-filesystems/).
+[RL Frameworks](contents/rl-frameworks/) are filed flat, one file per framework. [Evaluation / Rollout Frameworks](contents/evaluation-rollout-frameworks/) and [Eval / Training Harnesses](contents/eval-training-harnesses/) are filed flat. [Sandboxes](contents/sandboxes/) has [Hosted](contents/sandboxes/hosted/), [Dual Mode](contents/sandboxes/dual-mode/), and [Self-Hosted](contents/sandboxes/self-hosted/). [Runtime Engines](contents/runtime-engines/) has [Inference Engines](contents/runtime-engines/inference-engines/), [Inference Infrastructure](contents/runtime-engines/inference-infrastructure/), [Weight Update](contents/runtime-engines/weight-update/), [Training Engines](contents/runtime-engines/training-engines/), [Distributed Runtimes](contents/runtime-engines/distributed-runtimes/), [Rollout Data](contents/runtime-engines/rollout-data/), and [Shared Filesystems](contents/runtime-engines/shared-filesystems/).
 
 ## Categories
 
 | Category | Description | Location |
 | --- | --- | --- |
 | RL Frameworks | Reinforcement learning frameworks for training and evaluating LLMs. | [contents/rl-frameworks/](contents/rl-frameworks/) |
+| Evaluation / Rollout Frameworks | Frameworks that compose harness, model, task/dataset, and sandbox into parallel evaluations or RL rollouts. | [contents/evaluation-rollout-frameworks/](contents/evaluation-rollout-frameworks/) |
+| Eval / Training Harnesses | Lightweight agent scaffolds used as fixed or high-frequency harnesses in public benchmarks and training rollouts. | [contents/eval-training-harnesses/](contents/eval-training-harnesses/) |
+| Sandboxes | Hosted, dual-mode, and self-hostable sandbox / environment platforms for agent eval and RL rollouts. | [contents/sandboxes/](contents/sandboxes/) |
+| Hosted | Managed sandbox APIs without requiring you to operate the cluster first. | [contents/sandboxes/hosted/](contents/sandboxes/hosted/) |
+| Dual Mode | Sandbox platforms that support both managed cloud and self-host / open-source or BYOC deployments. | [contents/sandboxes/dual-mode/](contents/sandboxes/dual-mode/) |
+| Self-Hosted | Open sandbox / environment stacks you run on your own infrastructure, including frameworks paired with specific RL stacks. | [contents/sandboxes/self-hosted/](contents/sandboxes/self-hosted/) |
 | Runtime Engines | Runtime engines for executing and managing LLM-based reinforcement learning systems. | [contents/runtime-engines/](contents/runtime-engines/) |
 | Inference Engines | Specialized engines for efficient LLM inference during RL training and deployment. | [contents/runtime-engines/inference-engines/](contents/runtime-engines/inference-engines/) |
 | Inference Infrastructure | Inference data-path infrastructure: KV-cache platforms, their transfer and storage components, and storage I/O. | [contents/runtime-engines/inference-infrastructure/](contents/runtime-engines/inference-infrastructure/) |
