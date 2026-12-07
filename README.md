@@ -21,6 +21,51 @@ This repository is Awesome-LLM-RL. It is maintained in English.
 
 [RL Frameworks](contents/rl-frameworks/) are filed flat, one file per framework. [Evaluation / Rollout Frameworks](contents/evaluation-rollout-frameworks/) and [Eval / Training Harnesses](contents/eval-training-harnesses/) are filed flat. [Sandboxes](contents/sandboxes/) has [Hosted](contents/sandboxes/hosted/), [Dual Mode](contents/sandboxes/dual-mode/), and [Self-Hosted](contents/sandboxes/self-hosted/). [Runtime Engines](contents/runtime-engines/) has [Inference Engines](contents/runtime-engines/inference-engines/), [Inference Infrastructure](contents/runtime-engines/inference-infrastructure/), [Weight Update](contents/runtime-engines/weight-update/), [Training Engines](contents/runtime-engines/training-engines/), [Distributed Runtimes](contents/runtime-engines/distributed-runtimes/), [Rollout Data](contents/runtime-engines/rollout-data/), and [Shared Filesystems](contents/runtime-engines/shared-filesystems/).
 
+How the groups relate:
+
+```mermaid
+flowchart TB
+    subgraph rl["🎯 RL Frameworks"]
+        direction LR
+        RF["Training and evaluation frameworks"]
+    end
+
+    subgraph ev["🧪 Evaluation / Rollout Frameworks"]
+        direction LR
+        EF["Compose harness, model, task, and sandbox"]
+    end
+
+    subgraph hs["🧰 Eval / Training Harnesses"]
+        direction LR
+        H["Lightweight agent scaffolds"]
+    end
+
+    subgraph sb["📦 Sandboxes"]
+        direction LR
+        S1["Hosted"]
+        S2["Dual Mode"]
+        S3["Self-Hosted"]
+    end
+
+    subgraph rt["⚙️ Runtime Engines"]
+        direction LR
+        IE["Inference Engines"]
+        II["Inference Infrastructure"]
+        WU["Weight Update"]
+        TE["Training Engines"]
+        DR["Distributed Runtimes"]
+        RD["Rollout Data"]
+        SF["Shared Filesystems"]
+    end
+
+    rl -->|rollouts via| ev
+    rl -->|runs on| rt
+    ev -->|uses| hs
+    ev -->|runs in| sb
+    rl -.->|may use| hs
+    rl -.->|may use| sb
+```
+
 ## Categories
 
 | Category | Description | Location |
