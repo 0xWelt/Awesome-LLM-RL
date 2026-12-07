@@ -175,14 +175,19 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v6
 
+      # Name is scoped to the run attempt so a re-run does not collide with a
+      # previous github-pages artifact (actions/deploy-pages#338).
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: ./yaal/out
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
 
   skip-build:
     needs: check-changes
