@@ -52,12 +52,24 @@ contents/
     ├── inference-infrastructure/
     │   ├── _meta.md
     │   └── <entry>.md
-    └── training-engines/
+    ├── weight-update/
+    │   ├── _meta.md
+    │   └── <entry>.md
+    ├── training-engines/
+    │   ├── _meta.md
+    │   └── <engine>.md
+    ├── distributed-runtimes/
+    │   ├── _meta.md
+    │   └── <entry>.md
+    ├── rollout-data/
+    │   ├── _meta.md
+    │   └── <entry>.md
+    └── shared-filesystems/
         ├── _meta.md
-        └── <engine>.md
+        └── <entry>.md
 ```
 
-Entry files use YAML frontmatter with `name` and `link`. The description is the markdown body.
+Entry files use YAML frontmatter with `name` and `link`. The description is the markdown body. Cross-link a related entry with a markdown link to that entry's canonical `link`, using the entry name as the link text.
 
 Official previews follow yaal's list data rules (`yaal/AGENTS.md`, List data sources). `image` is optional. When present, set it in the entry frontmatter as an absolute `https` URL:
 

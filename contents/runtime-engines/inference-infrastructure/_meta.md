@@ -1,4 +1,4 @@
 ---
 title: Inference Infrastructure
 ---
-KV-cache and storage I/O infrastructure used by LLM inference, not a full serving engine and not an RL framework.
+Inference data-path infrastructure: KV-cache platforms, their transfer and storage components, and storage I/O. Not a full serving engine and not an RL framework.
