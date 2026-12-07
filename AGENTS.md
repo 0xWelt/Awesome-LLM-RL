@@ -35,6 +35,34 @@ Prettier, Husky, and lint-staged are no longer used.
 
 ## List data
 
-Stay in README mode (`README.md` and `README.es-ES.md`). Preview images do not require a `contents/` migration.
+This list is English-only. List data lives under `contents/`. `README.md` is the English positioning page, not the entry catalog. Do not add a translated README, a `contents-es/` tree, bilingual frontmatter, or a replacement Spanish page.
 
-Official previews follow yaal's list data rules (`yaal/AGENTS.md`, List data sources). `image` is optional. In README mode, put an absolute `https` URL after the entry as `<!-- image: https://... -->` (a bare `image:` line is also accepted). Use a real official project-site preview card, or a maintainer-set repository social preview (`repository-images.githubusercontent.com`) that is not merely a logo. GitHub auto-generated Open Graph cards (`opengraph.githubassets.com` and similar) are not acceptable. Skip logos, app icons, unofficial screenshots, ads, and price-promotion cards. Do not commit image binaries. Keep `README.es-ES.md` in sync with the same comments.
+Design directories from entries that exist. Do not add empty directories. Every folder has `_meta.md`: YAML `title` in the frontmatter, and the group description as the body.
+
+```
+contents/
+├── rl-frameworks/                  # flat; one file per framework
+│   ├── _meta.md
+│   └── <framework>.md
+└── runtime-engines/
+    ├── _meta.md
+    ├── inference-engines/
+    │   ├── _meta.md
+    │   └── <engine>.md
+    ├── inference-infrastructure/
+    │   ├── _meta.md
+    │   └── <entry>.md
+    └── training-engines/
+        ├── _meta.md
+        └── <engine>.md
+```
+
+Entry files use YAML frontmatter with `name` and `link`. The description is the markdown body.
+
+Official previews follow yaal's list data rules (`yaal/AGENTS.md`, List data sources). `image` is optional. When present, set it in the entry frontmatter as an absolute `https` URL:
+
+```yaml
+image: https://example.com/preview.png
+```
+
+Use a real official project-site preview card, or a maintainer-set repository social preview (`repository-images.githubusercontent.com`) that is not merely a logo. GitHub auto-generated Open Graph cards (`opengraph.githubassets.com` and similar) are not acceptable. Skip logos, app icons, unofficial screenshots, ads, and price-promotion cards. Do not commit image binaries.
