@@ -19,9 +19,7 @@ This repository is Awesome-LLM-RL. It is maintained in English.
 > files describing each folder. The live website is generated from these files
 > by `yaal/scripts/parse-readme.js`. This README is the positioning page, not the entry catalog.
 
-[RL Frameworks](contents/rl-frameworks/) are filed flat, one file per framework. [Evaluation / Rollout Frameworks](contents/evaluation-rollout-frameworks/) and [Eval / Training Harnesses](contents/eval-training-harnesses/) are filed flat. [Sandboxes](contents/sandboxes/) has [Hosted](contents/sandboxes/hosted/), [Dual Mode](contents/sandboxes/dual-mode/), and [Self-Hosted](contents/sandboxes/self-hosted/). [Runtime Engines](contents/runtime-engines/) has [Inference Engines](contents/runtime-engines/inference-engines/), [Inference Infrastructure](contents/runtime-engines/inference-infrastructure/), [Weight Update](contents/runtime-engines/weight-update/), [Training Engines](contents/runtime-engines/training-engines/), [Distributed Runtimes](contents/runtime-engines/distributed-runtimes/), [Rollout Data](contents/runtime-engines/rollout-data/), and [Shared Filesystems](contents/runtime-engines/shared-filesystems/).
-
-How the groups relate:
+## Architecture
 
 ```mermaid
 flowchart TB
@@ -99,7 +97,7 @@ link: https://example.com
 Description of the entry.
 ```
 
-Required frontmatter is `name` and `link`. An optional `image` must be an absolute `https` URL of an official preview. Do not invent one. Put a framework directly in `contents/rl-frameworks/`. Put a runtime entry in the matching subsection under `contents/runtime-engines/`. When an entry mentions another listed project, link that project's canonical URL.
+Required frontmatter is `name` and `link`. An optional `image` must be an absolute `https` URL of an official preview. Do not invent one. When an entry mentions another listed project, link that project's canonical URL. The entry is picked up when the website builds.
 
 ## Repo Status
 
