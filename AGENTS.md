@@ -35,7 +35,7 @@ Prettier, Husky, and lint-staged are no longer used.
 
 ## List data
 
-This list is English-only. List data lives under `contents/`. `README.md` is the English positioning page, not the entry catalog. Do not add a translated README, a `contents-es/` tree, bilingual frontmatter, or a replacement Spanish page.
+This repository is awesome-llm-rl (`https://github.com/0xWelt/awesome-llm-rl`), an English-only list. The live site is `https://0xwelt.github.io/awesome-llm-rl/`. List data lives under `contents/`. `README.md` is the English positioning page, not the entry catalog. Do not add a translated README, a `contents-es/` tree, bilingual frontmatter, or a replacement Spanish page.
 
 Design directories from entries that exist. Do not add empty directories. Every folder has `_meta.md`: YAML `title` in the frontmatter, and the group description as the body.
 
