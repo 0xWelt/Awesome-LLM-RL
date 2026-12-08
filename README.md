@@ -1,23 +1,26 @@
-# Awesome-LLM-RL
+<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" align="right"></a>
 
-[![Website](https://img.shields.io/website?url=https%3A%2F%2F0xWelt.github.io%2FAwesome-LLM-RL%2F&label=Live%20Site)](https://0xWelt.github.io/Awesome-LLM-RL/)
-[![GitHub stars](https://img.shields.io/github/stars/0xWelt/Awesome-LLM-RL?style=social)](https://github.com/0xWelt/Awesome-LLM-RL)
-[![GitHub forks](https://img.shields.io/github/forks/0xWelt/Awesome-LLM-RL?style=social)](https://github.com/0xWelt/Awesome-LLM-RL/fork)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome LLM RL
 
-A Curated List of Open-Source Projects, Tools, and Learning Resources about Reinforcement Learning with LLMs.
+Open-source projects, tools, and learning resources for reinforcement learning with LLMs.
 
-This repository is Awesome-LLM-RL. It is maintained in English.
+[![Website](https://img.shields.io/website?url=https%3A%2F%2F0xwelt.github.io%2Fawesome-llm-rl%2F&label=Live%20Site)](https://0xwelt.github.io/awesome-llm-rl/)
+[![GitHub stars](https://img.shields.io/github/stars/0xWelt/awesome-llm-rl?style=social)](https://github.com/0xWelt/awesome-llm-rl)
+[![GitHub forks](https://img.shields.io/github/forks/0xWelt/awesome-llm-rl?style=social)](https://github.com/0xWelt/awesome-llm-rl/fork)
 
-🌐 **Live Website**: [https://0xWelt.github.io/Awesome-LLM-RL/](https://0xWelt.github.io/Awesome-LLM-RL/)
+<br clear="right">
 
-![Awesome-LLM-RL](docs/Awesome-LLM-RL.png)
+<a href="https://0xwelt.github.io/awesome-llm-rl/"><img src="docs/Awesome-LLM-RL.png" alt="Live website" width="1520"></a>
 
-> **Content structure**: entries are organized in the [`contents/`](contents/) directory — one
-> markdown file per entry, grouped by section and subsection, with `_meta.md`
-> files describing each folder. The live website is generated from these files
-> by `yaal/scripts/parse-readme.js`. This README is the positioning page, not the entry catalog.
+> **Content structure**: entries are organized in the [`contents/`](contents/) directory — one markdown file per entry, grouped by section and subsection, with `_meta.md` files describing each folder. The live website is generated from these files by `yaal/scripts/parse-readme.js`. This README is the positioning page, not the entry catalog.
+
+The list follows the training stack: RL frameworks, the evaluation and rollout frameworks that compose a harness with a model and a sandbox, the harnesses those runs call, the sandboxes they run in, and the runtime engines underneath.
+
+## Contents
+
+- [Architecture](#architecture)
+- [Categories](#categories)
+- [Adding an entry](#adding-an-entry)
 
 ## Architecture
 
@@ -66,6 +69,8 @@ flowchart TB
 
 ## Categories
 
+<!--lint disable table-pipe-alignment-->
+
 | Category | Description | Location |
 | --- | --- | --- |
 | RL Frameworks | Reinforcement learning frameworks for training and evaluating LLMs. | [contents/rl-frameworks/](contents/rl-frameworks/) |
@@ -84,7 +89,11 @@ flowchart TB
 | Rollout Data | Queues and packed tensor stores for rollout and training payloads. | [contents/runtime-engines/rollout-data/](contents/runtime-engines/rollout-data/) |
 | Shared Filesystems | Distributed POSIX filesystems that can host a shared rollout pool. | [contents/runtime-engines/shared-filesystems/](contents/runtime-engines/shared-filesystems/) |
 
+<!--lint enable table-pipe-alignment-->
+
 ## Adding an entry
+
+Agents add entries. Category boundaries are in [AGENTS.md](AGENTS.md).
 
 Create a markdown file in the matching `contents/` folder:
 
@@ -99,25 +108,22 @@ Description of the entry.
 
 Required frontmatter is `name` and `link`. An optional `image` must be an absolute `https` URL of an official preview. Do not invent one. When an entry mentions another listed project, link that project's canonical URL. The entry is picked up when the website builds.
 
-## Repo Status
+## Contributing
 
-![Alt](https://repobeats.axiom.co/api/embed/289c0923eda71c1f8fd41f1a4862bcc95964481e.svg "Repobeats analytics image")
+Submissions are made by agents. See [contributing.md](contributing.md).
 
-## Contributors
+## Footnotes
 
-This project exists thanks to all the people who contribute.
+### Repository activity
 
-<a href="https://github.com/0xWelt/Awesome-LLM-RL/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=0xWelt/Awesome-LLM-RL" />
+![Repository activity](https://repobeats.axiom.co/api/embed/289c0923eda71c1f8fd41f1a4862bcc95964481e.svg 'Repository activity')
+
+### Contributors
+
+<a href="https://github.com/0xWelt/awesome-llm-rl/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=0xWelt/awesome-llm-rl" alt="Contributors">
 </a>
 
-## Star History
+### Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=0xWelt/Awesome-LLM-RL&type=Date)](https://star-history.com/#0xWelt/Awesome-LLM-RL&Date)
-
-## License
-
-[![Creative Commons License](http://i.creativecommons.org/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
-
-This work is licensed under a
-[Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
+[![Star history](https://api.star-history.com/svg?repos=0xWelt/awesome-llm-rl&type=Date)](https://star-history.com/#0xWelt/awesome-llm-rl&Date)
