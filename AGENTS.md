@@ -2,11 +2,12 @@
 
 ## Other lists
 
-The index of these yaal lists is [yaal](https://github.com/0xWelt/yaal). This list is open-source projects, tools, and learning resources for reinforcement learning with LLMs. Do not add an entry here when it belongs in another list:
+[yaal](https://github.com/0xWelt/yaal) is the index of these lists:
 
-- Agent products, services an agent can call, and models that drive agents belong in [awesome-agent-ecosystem](https://github.com/0xWelt/awesome-agent-ecosystem).
-- Generative image and video models, and products whose core is model-generated images or video, belong in [awesome-aigc](https://github.com/0xWelt/awesome-aigc).
-- Hardware whose core selling point is AI or an AI agent belongs in [awesome-ai-hardware](https://github.com/0xWelt/awesome-ai-hardware).
+- [Awesome-Agent-Ecosystem](https://github.com/0xWelt/awesome-agent-ecosystem): Terminal products people open, the services agents call, the models that drive them, and the open standards they share. A tool that authors an image or video as code and then renders it belongs here, under Agent Services / Design.
+- [Awesome-AI-Hardware](https://github.com/0xWelt/awesome-ai-hardware): Hardware products whose core selling point is AI or an AI agent.
+- [Awesome-AIGC](https://github.com/0xWelt/awesome-aigc): Generative image and video models, and products whose core is model-generated images or video.
+- [Awesome-LLM-RL](https://github.com/0xWelt/awesome-llm-rl): Open-source projects, tools, and learning resources for reinforcement learning with LLMs.
 
 ## Toolchain
 
