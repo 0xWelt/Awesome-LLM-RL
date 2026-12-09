@@ -1,5 +1,13 @@
 # CRUSH.md - Codebase Reference for Agents
 
+## Other lists
+
+The index of these yaal lists is [yaal](https://github.com/0xWelt/yaal). This list is open-source projects, tools, and learning resources for reinforcement learning with LLMs. Do not add an entry here when it belongs in another list:
+
+- Agent products, services an agent can call, and models that drive agents belong in [awesome-agent-ecosystem](https://github.com/0xWelt/awesome-agent-ecosystem).
+- Generative image and video models, and products whose core is model-generated images or video, belong in [awesome-aigc](https://github.com/0xWelt/awesome-aigc).
+- Hardware whose core selling point is AI or an AI agent belongs in [awesome-ai-hardware](https://github.com/0xWelt/awesome-ai-hardware).
+
 ## Toolchain
 
 This project consumes the [yaal](yaal/) submodule (Vite+ powered). Use
